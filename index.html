@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zoostr — logo submission</title>
+<style>
+  :root{--bg:#0B0B0F;--panel:#121218;--line:#232330;--txt:#f2ede8;--dim:#9a948c;--ember:#FF7A2F;--amber:#FFB347}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+  .wrap{max-width:1060px;margin:0 auto;padding:40px 20px 90px}
+  h1{margin:0 0 6px;font-size:clamp(26px,4vw,38px);letter-spacing:-.02em}
+  h1 span{color:var(--ember)}
+  .sub{color:var(--dim);max-width:72ch}
+  .hero{display:grid;grid-template-columns:320px 1fr;gap:26px;align-items:center;margin:34px 0 10px}
+  .hero img{width:320px;height:320px;border-radius:56px;display:block;background:#0B0B0F}
+  .lockup{background:#0B0B0F;border:1px solid var(--line);border-radius:16px;padding:10px}
+  .lockup img{width:100%;display:block}
+  section{margin-top:46px}
+  h2{font-size:20px;margin:0 0 14px;letter-spacing:-.01em}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+  .cell{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .cell img{display:block;margin:0 auto 10px;background:#0B0B0F;border-radius:12px}
+  .cell span{font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+  .light{background:#F6F1EA;color:#1a1714;border-radius:14px;padding:26px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+  .light img{width:96px;height:96px;border-radius:22px}
+  .light .word{font-size:34px;font-weight:700;letter-spacing:-1px;color:#141110}
+  .light .tag{font-size:11px;letter-spacing:5px;color:#B4541F}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+  th{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+  code{background:#1a1a22;padding:2px 6px;border-radius:6px;font-size:13px;color:#FFD08A}
+  .note{color:var(--dim);font-size:13px}
+  a{color:var(--amber)}
+  .files{font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Zoostr — <span>a hearth, not a firework</span></h1>
+  <p class="sub">A mark for a Creator Hearth: the arch is the hearth stone, the flame is the work that happens in front of it,
+  and the flame carries a bold <strong>Z</strong> cut out of its own light. Wordmark follows the same geometry — one idea, two scales.</p>
+
+  <div class="hero">
+    <img src="zoostr-1024.png" alt="Zoostr mark">
+    <div class="lockup"><img src="zoostr-logo.svg" alt="Zoostr logo with wordmark"></div>
+  </div>
+
+  <section>
+    <h2>Why this reads at every size</h2>
+    <div class="grid">
+      <div class="cell"><img src="zoostr-mark.svg" width="32" height="32" alt=""><span>32 px favicon</span></div>
+      <div class="cell"><img src="zoostr-mark.svg" width="64" height="64" alt=""><span>64 px</span></div>
+      <div class="cell"><img src="zoostr-mark.svg" width="128" height="128" alt=""><span>128 px</span></div>
+      <div class="cell"><img src="zoostr-mark.svg" width="192" height="192" alt=""><span>192 px</span></div>
+    </div>
+    <p class="note">The mark is built from two shapes only: an arch and a flame. That is why the 32px version still reads — there is nothing thin to lose.</p>
+  </section>
+
+  <section>
+    <h2>On light</h2>
+    <div class="light">
+      <img src="zoostr-mark.svg" alt="">
+      <div>
+        <div class="word">Zoostr</div>
+        <div class="tag">CREATOR HEARTH</div>
+      </div>
+    </div>
+    <p class="note">The mark holds on light backgrounds because the arch is a warm near-black, not pure black — it stays a shape instead of becoming a hole.</p>
+  </section>
+
+  <section>
+    <h2>Construction</h2>
+    <table>
+      <tr><th>Element</th><th>Meaning</th><th>Geometry</th></tr>
+      <tr><td>Arch</td><td>the hearth — the enclosing structure of a creative practice</td><td>1:1 semicircle on a straight base, stroke 6/1024</td></tr>
+      <tr><td>Flame</td><td>the work itself, made by the creator</td><td>Bezier teardrop, 200×318, gradient #FF4D1F → #FFB347</td></tr>
+      <tr><td>Z</td><td>Zoostr; the name is inside the fire, not beside it</td><td>negative cut, 94×96, 92% opacity so embers show through</td></tr>
+      <tr><td>Base bar</td><td>the stone line the hearth stands on</td><td>320×26, radius 13</td></tr>
+      <tr><td>Embers</td><td>sparks that escaped — the community around the work</td><td>3 circles, 6–13 px, opacity .7–.85</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Palette</h2>
+    <div class="grid">
+      <div class="cell" style="background:#0B0B0F"><span style="color:#9a948c">#0B0B0F · night</span></div>
+      <div class="cell" style="background:#FF4D1F"><span style="color:#2a0f06">#FF4D1F · ember</span></div>
+      <div class="cell" style="background:#FF7A2F"><span style="color:#2a0f06">#FF7A2F · flame</span></div>
+      <div class="cell" style="background:#FFB347"><span style="color:#2a0f06">#FFB347 · amber</span></div>
+      <div class="cell" style="background:#2A1A12"><span style="color:#d9c9bd">#2A1A12 · arch</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Files</h2>
+    <p class="files">
+      <a href="zoostr-1024.png">zoostr-1024.png</a> — square 1024×1024 PNG ·
+      <a href="zoostr-mark.svg">zoostr-mark.svg</a> — mark only, scalable ·
+      <a href="zoostr-logo.svg">zoostr-logo.svg</a> — mark + wordmark lockup
+    </p>
+    <p class="note">Typeface in the lockup: Inter (SemiBold 700 for the wordmark, 500 with 9px tracking for the tagline). If Inter is unavailable, the SVG falls back to Helvetica/Arial without breaking.</p>
+  </section>
+
+  <footer class="note" style="margin-top:50px">Submitted for the Zoostr logo bounty. Designed with an AI agent (Claude via DeepSeek Harness), as the bounty rules require disclosing.</footer>
+</div>
+</body>
+</html>

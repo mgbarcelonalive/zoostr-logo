@@ -1,0 +1,48 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Zoostr mark">
+  <defs>
+    <linearGradient id="ember" x1="0" y1="1" x2="0.35" y2="0">
+      <stop offset="0%" stop-color="#FF4D1F"/>
+      <stop offset="55%" stop-color="#FF7A2F"/>
+      <stop offset="100%" stop-color="#FFB347"/>
+    </linearGradient>
+    <linearGradient id="hearth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A2E1E"/>
+      <stop offset="100%" stop-color="#1B120D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.55" r="0.5">
+      <stop offset="0%" stop-color="#FF7A2F" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#FF7A2F" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FF7A2F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="1024" rx="220" fill="#0B0B0F"/>
+  <ellipse cx="512" cy="560" rx="360" ry="330" fill="url(#glow)"/>
+
+  <!-- hearth arch -->
+  <path d="M300 764 L300 486 A212 212 0 0 1 724 486 L724 764 Z" fill="url(#hearth)"/>
+  <path d="M300 764 L300 486 A212 212 0 0 1 724 486 L724 764"
+        fill="none" stroke="#FF7A2F" stroke-opacity="0.45" stroke-width="7"/>
+  <path d="M322 764 L322 490 A190 190 0 0 1 702 490 L702 764"
+        fill="none" stroke="#FFB347" stroke-opacity="0.12" stroke-width="4"/>
+
+  <!-- flame that doubles as a Z -->
+  <path d="M512 300
+           C 566 372, 612 402, 612 486
+           C 612 566, 566 618, 512 618
+           C 458 618, 412 566, 412 486
+           C 412 430, 440 392, 470 356
+           C 470 414, 486 436, 506 452
+           C 520 410, 516 352, 512 300 Z"
+        fill="url(#ember)"/>
+  <!-- Z cut -->
+  <path d="M466 470 L560 470 L560 494 L512 540 L560 540 L560 566 L466 566 L466 540 L514 494 L466 494 Z"
+        fill="#0B0B0F" opacity="0.92"/>
+
+  <!-- embers -->
+  <circle cx="404" cy="392" r="13" fill="#FFB347" opacity="0.85"/>
+  <circle cx="624" cy="430" r="9" fill="#FF7A2F" opacity="0.75"/>
+  <circle cx="588" cy="336" r="6" fill="#FFD08A" opacity="0.7"/>
+</svg>
+
+
